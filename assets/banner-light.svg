@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Trương Tấn Sang — Mobile React Native, Web and Frontend Developer">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="278" rx="22" />
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbfdfb" />
+      <stop offset="55%" stop-color="#f2fbf4" />
+      <stop offset="100%" stop-color="#e8f7ec" />
+    </linearGradient>
+
+    <radialGradient id="moonAura" cx="725" cy="140" r="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#4ade80" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#e8f7ec" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moonDisk" cx="712" cy="118" r="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="72%" stop-color="#dcfce7" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0.92" />
+    </radialGradient>
+
+    <linearGradient id="headGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="85%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+
+    <linearGradient id="laptopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <linearGradient id="bambooGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a" />
+      <stop offset="55%" stop-color="#4ade80" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#16a34a" opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      fill: #0f172a;
+      letter-spacing: -0.6px;
+    }
+    .subtitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16.5px;
+      font-weight: 600;
+      fill: #334155;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;
+    }
+    .badge-text {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      fill: #15803d;
+      letter-spacing: 1.1px;
+    }
+    .quote {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 12.5px;
+      fill: #b45309;
+    }
+    .pill-text {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: #1e293b;
+    }
+    .sway-slow {
+      transform-origin: 855px 280px;
+      animation: sway 6.5s ease-in-out infinite;
+    }
+    .sway-mid {
+      transform-origin: 822px 280px;
+      animation: sway 5.2s ease-in-out infinite reverse;
+    }
+    .float-a {
+      animation: floatA 4.6s ease-in-out infinite;
+    }
+    .float-b {
+      animation: floatB 5.4s ease-in-out infinite;
+    }
+    .pulse-dot {
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    .blink {
+      transform-origin: 725px 129px;
+      animation: blink 5.5s ease-in-out infinite;
+    }
+    .orbit {
+      transform-origin: 725px 140px;
+      animation: spin 42s linear infinite;
+    }
+
+    @keyframes sway {
+      0%, 100% { transform: rotate(-1.5deg); }
+      50% { transform: rotate(2deg); }
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(6px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      96% { transform: scaleY(0.08); }
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect x="0" y="0" width="900" height="280" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="900" height="280" fill="url(#dotGrid)" />
+    <rect x="0" y="0" width="900" height="280" fill="url(#moonAura)" />
+
+    <!-- Subtle Left Bamboo Accent -->
+    <g opacity="0.28">
+      <rect x="16" y="0" width="7" height="280" rx="3" fill="url(#bambooGrad)" />
+      <rect x="14" y="68" width="11" height="3" rx="1.5" fill="#15803d" />
+      <rect x="14" y="152" width="11" height="3" rx="1.5" fill="#15803d" />
+      <rect x="14" y="232" width="11" height="3" rx="1.5" fill="#15803d" />
+      <path d="M23 70 Q44 54 55 62 Q40 76 23 73 Z" fill="#22c55e" />
+      <path d="M23 154 Q40 142 50 148 Q37 160 23 156 Z" fill="#22c55e" />
+    </g>
+
+    <!-- Right Background Bamboo Forest -->
+    <g class="sway-mid" opacity="0.3">
+      <rect x="818" y="26" width="8" height="260" rx="4" fill="url(#bambooGrad)" />
+      <rect x="816" y="92" width="12" height="3" rx="1.5" fill="#15803d" />
+      <rect x="816" y="178" width="12" height="3" rx="1.5" fill="#15803d" />
+      <path d="M818 93 Q792 78 780 88 Q798 100 818 96 Z" fill="#22c55e" />
+      <path d="M826 178 Q850 160 864 168 Q846 184 826 181 Z" fill="#22c55e" />
+    </g>
+
+    <g class="sway-slow" opacity="0.45">
+      <rect x="854" y="-6" width="11" height="292" rx="5" fill="url(#bambooGrad)" />
+      <rect x="851" y="62" width="17" height="3.5" rx="1.5" fill="#15803d" />
+      <rect x="851" y="146" width="17" height="3.5" rx="1.5" fill="#15803d" />
+      <rect x="851" y="228" width="17" height="3.5" rx="1.5" fill="#15803d" />
+      <path d="M854 63 Q824 44 808 56 Q830 72 854 67 Z" fill="#16a34a" />
+      <path d="M854 148 Q826 132 812 142 Q832 156 854 151 Z" fill="#22c55e" />
+      <path d="M865 106 Q884 92 895 98 Q882 112 865 109 Z" fill="#16a34a" />
+    </g>
+
+    <!-- LEFT CONTENT -->
+    <g>
+      <rect x="54" y="36" width="224" height="28" rx="14" fill="#16a34a" fill-opacity="0.11" stroke="#16a34a" stroke-opacity="0.32" stroke-width="1" />
+      <circle class="pulse-dot" cx="70" cy="50" r="4.2" fill="#16a34a" />
+      <text x="83" y="54.5" class="badge-text">DRAGON WARRIOR OF UI</text>
+
+      <text x="54" y="114" class="title">Trương Tấn Sang</text>
+
+      <text x="54" y="148" class="subtitle">
+        <tspan fill="#0284c7">Mobile (React Native)</tspan>
+        <tspan fill="#94a3b8">  ·  </tspan>
+        <tspan fill="#334155">Web &amp; Frontend Developer</tspan>
+      </text>
+
+      <text x="54" y="182" class="quote">"No secret ingredient — just clean UI &amp; React Native."</text>
+
+      <g transform="translate(54, 210)">
+        <rect x="0" y="0" width="124" height="32" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+        <circle cx="16" cy="16" r="4" fill="#0284c7" />
+        <text x="28" y="20.5" class="pill-text">React Native</text>
+
+        <rect x="134" y="0" width="142" height="32" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+        <circle cx="150" cy="16" r="4" fill="#16a34a" />
+        <text x="162" y="20.5" class="pill-text">Web &amp; Frontend</text>
+
+        <rect x="286" y="0" width="164" height="32" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+        <circle cx="302" cy="16" r="4" fill="#d97706" />
+        <text x="314" y="20.5" class="pill-text">@Sangtruong11705</text>
+      </g>
+    </g>
+
+    <!-- RIGHT ILLUSTRATION: JADE MOON + CODING PANDA -->
+    <g>
+      <circle class="orbit" cx="725" cy="140" r="106" fill="none" stroke="#16a34a" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="6 9" />
+      <circle cx="725" cy="140" r="90" fill="url(#moonDisk)" stroke="#86efac" stroke-width="1.5" />
+
+      <!-- Floating Mini Mobile UI Wireframe Card -->
+      <g class="float-a">
+        <rect x="572" y="54" width="58" height="94" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+        <rect x="592" y="60" width="18" height="3" rx="1.5" fill="#cbd5e1" />
+        <rect x="580" y="70" width="42" height="16" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="0.9" />
+        <circle cx="588" cy="78" r="3.2" fill="#16a34a" />
+        <rect x="595" y="75.5" width="21" height="2.4" rx="1.2" fill="#166534" />
+        <rect x="595" y="79.5" width="14" height="2" rx="1" fill="#16a34a" opacity="0.65" />
+        <rect x="580" y="92" width="19" height="20" rx="4" fill="#f1f5f9" stroke="#38bdf8" stroke-width="0.9" />
+        <rect x="603" y="92" width="19" height="20" rx="4" fill="#f1f5f9" stroke="#f59e0b" stroke-width="0.9" />
+        <rect x="580" y="118" width="42" height="10" rx="3.5" fill="#f1f5f9" />
+        <rect x="585" y="121.5" width="24" height="3" rx="1.5" fill="#0284c7" opacity="0.85" />
+        <rect x="591" y="139" width="20" height="2.5" rx="1.25" fill="#cbd5e1" />
+      </g>
+
+      <!-- Floating Code Tag -->
+      <g class="float-b">
+        <rect x="794" y="24" width="66" height="28" rx="8" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.3" />
+        <text x="827" y="42.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#0284c7">&lt;UI /&gt;</text>
+      </g>
+
+      <!-- Bamboo Sprig behind Panda's Right Ear -->
+      <g>
+        <path d="M776 74 Q798 56 812 64 Q798 78 776 78 Z" fill="#16a34a" />
+        <path d="M779 78 Q803 74 813 85 Q795 92 778 82 Z" fill="#22c55e" />
+      </g>
+
+      <!-- Panda Torso -->
+      <path d="M663 259 C663 200, 682 178, 725 178 C768 178, 787 200, 787 259 Z" fill="#18181b" />
+      <ellipse cx="725" cy="204" rx="28" ry="18" fill="#ffffff" />
+
+      <!-- Panda Ears -->
+      <circle cx="677" cy="85" r="21" fill="#18181b" />
+      <ellipse cx="674" cy="81" rx="8" ry="6" fill="#2c2c33" transform="rotate(-22 674 81)" />
+      <circle cx="773" cy="85" r="21" fill="#18181b" />
+      <ellipse cx="776" cy="81" rx="8" ry="6" fill="#2c2c33" transform="rotate(22 776 81)" />
+
+      <!-- Panda Head (with subtle dark outline for Light Mode contrast) -->
+      <path d="M725 78 C764 78, 788 102, 790 135 C792 165, 766 187, 725 187 C684 187, 658 165, 660 135 C662 102, 686 78, 725 78 Z" fill="url(#headGrad)" stroke="#18181b" stroke-opacity="0.16" stroke-width="1.5" />
+
+      <!-- Eye Patches -->
+      <ellipse cx="697" cy="131" rx="17.5" ry="21.5" fill="#18181b" transform="rotate(-17 697 131)" />
+      <ellipse cx="753" cy="131" rx="17.5" ry="21.5" fill="#18181b" transform="rotate(17 753 131)" />
+
+      <!-- Eyes -->
+      <g class="blink">
+        <circle cx="700" cy="129" r="7.2" fill="#ffffff" />
+        <circle cx="701.5" cy="129" r="4.4" fill="#09090b" />
+        <circle cx="699" cy="126.5" r="2.1" fill="#ffffff" />
+        <circle cx="704" cy="131.5" r="1" fill="#ffffff" />
+
+        <circle cx="750" cy="129" r="7.2" fill="#ffffff" />
+        <circle cx="748.5" cy="129" r="4.4" fill="#09090b" />
+        <circle cx="747" cy="126.5" r="2.1" fill="#ffffff" />
+        <circle cx="752" cy="131.5" r="1" fill="#ffffff" />
+      </g>
+
+      <!-- Rosy Cheeks -->
+      <ellipse cx="678" cy="153" rx="9" ry="5" fill="#fb7185" opacity="0.45" />
+      <ellipse cx="772" cy="153" rx="9" ry="5" fill="#fb7185" opacity="0.45" />
+
+      <!-- Nose & Smile -->
+      <path d="M717 145 Q725 141 733 145 Q731 153 725 154 Q719 153 717 145 Z" fill="#18181b" />
+      <ellipse cx="723" cy="145.8" rx="2.4" ry="1.2" fill="#52525b" />
+      <path d="M725 154 L725 159.5 M713 159.5 Q719 167.5 725 159.5 Q731 167.5 737 159.5" fill="none" stroke="#18181b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+
+      <!-- Laptop -->
+      <g>
+        <rect x="668" y="193" width="114" height="67" rx="9" fill="url(#laptopGrad)" stroke="#475569" stroke-width="1.4" />
+        <rect x="656" y="257" width="138" height="8" rx="4" fill="#475569" />
+        <rect x="708" y="257" width="34" height="3.5" rx="1.75" fill="#94a3b8" />
+
+        <g transform="translate(725, 226)">
+          <ellipse cx="0" cy="0" rx="17" ry="6.4" fill="none" stroke="#38bdf8" stroke-width="1.9" />
+          <ellipse cx="0" cy="0" rx="17" ry="6.4" fill="none" stroke="#38bdf8" stroke-width="1.9" transform="rotate(60)" />
+          <ellipse cx="0" cy="0" rx="17" ry="6.4" fill="none" stroke="#38bdf8" stroke-width="1.9" transform="rotate(120)" />
+          <circle cx="0" cy="0" r="3.2" fill="#38bdf8" />
+        </g>
+
+        <ellipse cx="667" cy="227" rx="12" ry="15" fill="#18181b" transform="rotate(-14 667 227)" />
+        <ellipse cx="783" cy="227" rx="12" ry="15" fill="#18181b" transform="rotate(14 783 227)" />
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="278" rx="22" fill="none" stroke="#bbf7d0" stroke-width="1.6" />
+</svg>
